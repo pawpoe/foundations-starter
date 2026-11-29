@@ -17,3 +17,5 @@ If the restaurant bill is $50.00
 - Total: $57.50
 
 ## Starter Code
+def get_bill(amount):
+  # Your code here
