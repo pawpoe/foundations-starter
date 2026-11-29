@@ -16,6 +16,3 @@ If the restaurant bill is $50.00
 - Tip: $7.50
 - Total: $57.50
 
-## Starter Code (In Python)
-def get_bill(amount):
-  # Your code here
