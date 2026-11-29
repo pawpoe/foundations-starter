@@ -1,4 +1,6 @@
-### Instructor Guide
+### Overview
+
+## Instructor Guide
 
 1. Introduce Python for loops using presentation slides.
 2. Explain how the range() function works.
